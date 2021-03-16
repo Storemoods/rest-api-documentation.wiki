@@ -116,7 +116,7 @@ The `status` envelop has 3 fields
 
 ```
 ## Health
-curl "https://api.storemoods.com/graph/device/health?account_nr%5B%5D=<your-account-number-here>" \
+curl "https://api.storemoods.com/graph/device/health?account_id%5B%5D=<your-account-id-here>" \
      -H 'Content-Type: application/json' \
      -H 'X-Auth-Token: <token-here>'
 ```
