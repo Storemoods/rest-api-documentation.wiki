@@ -37,7 +37,7 @@ The response contains a list of `Account` structures
     "id": 18,
     "package_id": "pro",
     "account_nr": "DE-12345",
-    "name": "We Care Market Inc.",
+    "name": "ACME Inc.",
     "status": "active",
     "logo": {
       "sm": "https://cdn.storemoods.com/account/abcdeadbeef-sm.jpg",
