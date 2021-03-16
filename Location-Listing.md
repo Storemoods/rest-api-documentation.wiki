@@ -83,7 +83,7 @@ The response contains a list of `Branch` structures
 ### Example call with CURL
 
 ```
-curl "https://staging-api.storemoods.com/graph/branch" \
+curl "https://api.storemoods.com/graph/branch" \
      -H 'Content-Type: application/json' \
      -H 'X-Auth-Token: <token-here>'
 ```
