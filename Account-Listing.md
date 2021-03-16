@@ -57,7 +57,7 @@ The response contains a list of `Account` structures
 ### Example call with CURL
 
 ```
-curl "https://staging-api.storemoods.com/graph/account" \
+curl "https://api.storemoods.com/graph/account" \
      -H 'Content-Type: application/json' \
      -H 'X-Auth-Token: <token-here>'
 ```
