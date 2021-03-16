@@ -40,9 +40,9 @@ The response contains a list of `Account` structures
     "name": "We Care Market Inc.",
     "status": "active",
     "logo": {
-      "sm": "https://staging-storage.storemoods.com/account/d1f98aae0faf4cb2ecca443dc27ab0d4c50dc858-sm.jpg",
-      "md": "https://staging-storage.storemoods.com/account/d1f98aae0faf4cb2ecca443dc27ab0d4c50dc858-md.jpg",
-      "lg": "https://staging-storage.storemoods.com/account/d1f98aae0faf4cb2ecca443dc27ab0d4c50dc858-lg.jpg"
+      "sm": "https://cdn.storemoods.com/account/abcdeadbeef-sm.jpg",
+      "md": "https://cdn.storemoods.com/account/abcdeadbeef-md.jpg",
+      "lg": "https://cdn.storemoods.com/account/abcdeadbeef-lg.jpg"
     }
   }
 ]
