@@ -13,7 +13,7 @@ Device health status updates on average every 5 minutes.
 ### Parameters
 
 * account_id (can be an array `account_id[]`)
-  * Can be retrieved using REST-A-3
+  * Can be retrieved via [Account Listing](https://github.com/Storemoods/rest-api/wiki/Account-Listing)
 * id (can be an array `id[]`)
 
 
