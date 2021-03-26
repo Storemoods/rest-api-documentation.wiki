@@ -29,11 +29,11 @@ The response contains a list of `Branch` structures
 * **street** `string` the address street of the location.
 * **street_nr** `string` the address street number of the location.
 * **timezone** `string` the timezone of the location.
-* lng `double` the longitude of the location
-* lat `double` the latitude of the location
-* weather `string` latest reported weather at the location
-* temperature `string` the latest reported temperature at the location
-* status `string` location status in the platform.
+* **lng** `double` the longitude of the location
+* **lat** `double` the latitude of the location
+* **weather** `string` latest reported weather at the location
+* **temperature** `string` the latest reported temperature at the location
+* **status** `string` location status in the platform.
 
 ### Example Response
 
