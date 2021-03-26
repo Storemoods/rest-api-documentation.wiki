@@ -37,7 +37,7 @@ forEach(status in jsonResult) {
 So at this point we have a healthStatus array that we can render as a nice table utilizing the NOC platform of choice. Storing the statuses in my servers I can also generate a nice chart so I can visually detect patterns.
 
 
-#### Extra Bits
+#### Going the Extra-Mile, Pins on a Map
 Besides the usual dull table-like view I can also put the locations with pins on a map so I can actually also see geographical clusters that can be helpful in problem-solving. For that I need the coordinates of the locations. If I don't already have them, I can also get them from the API. All I need to do is adjust the locationsMap building code a bit as the coordinates are included in the location listing.
 
 
