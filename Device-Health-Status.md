@@ -20,7 +20,7 @@ Device health status updates on average every 5 minutes.
 
 ### Response
 
-The response contains the device `id` and the envelope `status`.
+The response contains the `device_id`, `branch_id` and the envelope `status`.
 
 The `status` envelop has 3 fields
 
@@ -57,8 +57,9 @@ The `status` envelop has 3 fields
 
 ```json
 [
-  {
-    "id": 1647,
+{
+    "device_id": 70,
+    "branch_id": 36,
     "status": {
       "status": 3,
       "status_enum": "STATUS_CRITICAL",
@@ -66,45 +67,15 @@ The `status` envelop has 3 fields
     }
   },
   {
-    "id": 17336,
+    "device_id": 71,
+    "branch_id": 37,
     "status": {
       "status": 4,
       "status_enum": "STATUS_INDIFFERENT",
       "message": "Uninitialized"
     }
   },
-  {
-    "id": 17337,
-    "status": {
-      "status": 4,
-      "status_enum": "STATUS_INDIFFERENT",
-      "message": "Uninitialized"
-    }
-  },
-  {
-    "id": 28601,
-    "status": {
-      "status": 4,
-      "status_enum": "STATUS_INDIFFERENT",
-      "message": "Uninitialized"
-    }
-  },
-  {
-    "id": 28602,
-    "status": {
-      "status": 4,
-      "status_enum": "STATUS_INDIFFERENT",
-      "message": "Uninitialized"
-    }
-  },
-  {
-    "id": 30026,
-    "status": {
-      "status": 0,
-      "status_enum": "STATUS_OK",
-      "message": "Healthy"
-    }
-  }
+
 ]
 ```
 
