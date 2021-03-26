@@ -2,7 +2,7 @@ A common use-case is incorporating the device health status to a NOC centre. Ide
 
 
 ### First things first,
-I would need to request a NOC user and I issue my API token - alternatively, I can always issue an API token for my normal user however that would allow anyone who has access to that token to abuse it.
+I would need to request a NOC user and [issue an API token](https://staging-portal.storemoods.com/my/tokens) - alternatively, I can always issue an API token for my normal user however that would allow anyone who has access to that token to abuse it.
 
 
 ### Locations Listing
