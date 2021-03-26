@@ -1,7 +1,7 @@
 A common use-case is incorporating the device health status to a NOC centre. Ideally, as an admin, I would like to have a list with 2 columns. The first column would indicate the location, the second column the device serial number and the third column the health status.
 
 
-#### First things first,
+### First things first,
 I would need to request a NOC user and I issue my API token - alternatively, I can always issue an API token for my normal user however that would allow anyone who has access to that token to abuse it.
 
 
