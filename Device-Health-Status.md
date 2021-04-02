@@ -57,7 +57,7 @@ The `status` envelop has 3 fields
 
 ```json
 [
-{
+  {
     "device_id": 70,
     "branch_id": 36,
     "status": {
@@ -74,8 +74,7 @@ The `status` envelop has 3 fields
       "status_enum": "STATUS_INDIFFERENT",
       "message": "Uninitialized"
     }
-  },
-
+  }
 ]
 ```
 
