@@ -12,7 +12,7 @@ Retrieve a list of all locations this token has access to.
 
 ### Parameters
 
-* **account_id** `int` filter for specific account
+* **account_id** `int` *optional* filter for specific account
 
 
 
