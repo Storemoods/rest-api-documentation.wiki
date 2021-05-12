@@ -2,6 +2,9 @@ Should be able to reach the following domains
 
 * Any `storemoods.com` subdomain (`*.storemoods.com`)
 
+Default DNS connectivity
+
+* By default the device uses the [Cloudflare DNS service](https://blog.cloudflare.com/announcing-1111/) (1.1.1.1 and 1.0.0.1)
 
 
 
