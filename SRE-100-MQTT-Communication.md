@@ -118,7 +118,7 @@ The claim `radio.storemoods.com` contains the following structure
 * **length** of the music track in milliseconds format (accuracy in seconds - 224000ms = 224sec)
 
 ### Extended Mode
-In the extended mode and only when this is activated in the Admin for a particular device the **next_music** record **additionally** includes the following data
+In the extended mode and only when this is activated in the Admin for a particular device the **next_music** record **additionally** includes the following structure
 ```json
 {
   "title": "Still of the night",
