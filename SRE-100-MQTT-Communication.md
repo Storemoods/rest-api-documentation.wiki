@@ -112,6 +112,18 @@ The claim `radio.storemoods.com` contains the following structure
 }
 ```
 
+### NEXT_MUSIC (extended mode)
+In the extended mode and only when this is activated in the Admin for a particular device the **next_music** record **additionally** includes the following data
+```json
+{
+  "title": "Still of the night",
+  "artist": "Whitesnake",
+  "genre": "Rock",
+  "lang": "en",
+  "bpm": 115
+}
+```
+
 * **@type** always contains the value next_music
 * **@ts** UNIX timestamp in milliseconds when the message was issued (iat in milliseconds accuracy). It is provided as a **string** to enable devices with 32bit only support to process it. 64bit devices can simply cast it to an integer.
 * **starts_at** UNIX timestamp in milliseconds when the next music track will start playing. It is provided as a **string** to enable devices with 32bit only support to process it. 64bit devices can simply cast it to an integer.
