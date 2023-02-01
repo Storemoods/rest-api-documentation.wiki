@@ -117,7 +117,7 @@ The claim `radio.storemoods.com` contains the following structure
 * **session_uuid** the UUID of the player (not to be confused with the UUID of the device as a device might be running multiple players)
 * **length** of the music track in milliseconds format (accuracy in seconds - 224000ms = 224sec)
 
-### NEXT_MUSIC (extended mode)
+### Extended Mode
 In the extended mode and only when this is activated in the Admin for a particular device the **next_music** record **additionally** includes the following data
 ```json
 {
