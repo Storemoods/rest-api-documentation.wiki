@@ -54,6 +54,21 @@ The claim `radio.storemoods.com` contains the following structure
 * **identifier** a user defined "trigger" code as set at the portal
 * **length** of the promo in milliseconds format (accuracy in seconds - 22000ms = 22sec)
 
+### Custom Data
+When the promo clip custom user data announcement is enabled for the account you will receive additionally
+the following data.
+
+This data can be added at the portal at each individual promo clips. Any text saved there will be delivered as
+string over the `next_promo` MQTT event. The limit for this field is 5000 characters.
+
+```json
+{
+  "custom_data": "....."
+}
+```
+
+* **custom_data** the custom data as provided for each individual promo clip (always a string)
+
 ## Example
 
 Copy-paste the following JWT to [jwt.io](https://jwt.io/) to see what the JWT looks like once decoded. You can also copy-paste the public key provided below to have the signature verified.
